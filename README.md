@@ -12,7 +12,7 @@
 
 🎓 3rd-year **BE in Artificial Intelligence & Machine Learning** student at Acharya Institute of Technology, Bengaluru
 <br>🏆 Hackathon regular — I lead teams and ship working demos under deadline pressure
-<br>🔭 Currently building an **AI-Based Project Idea Novelty Checker** — semantic similarity of project ideas against past projects, arXiv and GitHub (Sentence-Transformers + FAISS + FastAPI)
+<br>🔭 Built and shipped an **AI-Based Project Idea Novelty Checker** — semantic similarity of project ideas against live research papers and GitHub (Sentence-Transformers + FAISS + FastAPI); now prototyping **KalaSetu AI**, a voice-first booking-to-payment platform for folk artists
 <br>☁️ Completed a **Cloud Computing internship at CodeOrbit Tech** (Batch 8) — AWS EC2, S3 and cloud fundamentals, all three tasks delivered
 <br>💬 Ask me about **Flutter, Serverpod, Python, hackathon strategy**
 
@@ -38,7 +38,10 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **FieldSync** | Offline-first field-team coordination — assign tasks, work fully offline with photo evidence, auto-sync on reconnect (Flutter + Serverpod 4, CRDT sync) | [Repo](https://github.com/arya123-sudo/fieldsync) · [Live demo](https://fieldsync.serverpod.space/app/) · [Video](https://youtu.be/I6a5SK4aNXw) |
+| **Project Idea Novelty Checker** | AI novelty check for project ideas — SBERT + FAISS similarity search over live research papers and GitHub, with an own fine-tuned model track (college mini-project) | [Repo](https://github.com/arya123-sudo/project-idea-novelty-checker) · [Live demo](https://arya123-sudo.github.io/project-idea-novelty-checker/) |
+| **KalaSetu AI** | Voice-first booking-to-payment platform for folk artists — voice onboarding in Kannada/Hindi/English, explainable matching, buyer-paid 5% fee (GAVS hackathon, team pioneer pixels) | [Repo](https://github.com/arya123-sudo/kalasetu-ai) · [Live demo](https://arya123-sudo.github.io/kalasetu-ai/) |
+| **IPO ExitIQ** | AI that predicts IPO listing gains and gives Sell / Hold / Partial-Sell signals with reasons (XGBoost on real Indian IPO data) | [Repo](https://github.com/arya123-sudo/ipo-exitiq) · [Live demo](https://arya123-sudo.github.io/ipo-exitiq/) |
+| **FieldSync** | Offline-first field-team coordination — assign tasks, work fully offline with photo evidence, auto-sync on reconnect (Flutter + Serverpod 4, CRDT sync) | [Repo](https://github.com/arya123-sudo/fieldsync) · [Video](https://youtu.be/I6a5SK4aNXw) |
 | **AccessFlow** | AI-powered adaptive TV navigation for users with motor impairments — weighted-graph + Dijkstra pathfinding, Fitts-law effort model (Amazon Devices Hackathon, Fire TV track) | [Repo](https://github.com/arya123-sudo/AccessFlow) · [Live demo](https://arya123-sudo.github.io/AccessFlow/) |
 | **QuoteLens** | Purchase-approval agent for small businesses — 4-agent pipeline that extracts, normalises, compares and recommends supplier quotes with a human approval gate (WCC Launchpad 30) | [Repo](https://github.com/arya123-sudo/quotelens) |
 | **Incident2Fix** | Production Error → Root Cause → Fix → Regression Test automation (IBM Bob 2.0 Hackathon, lablab.ai) | [Repo](https://github.com/arya123-sudo/incident2fix) · [Live demo](https://incident2fix.onrender.com) |
@@ -49,7 +52,9 @@
 - **FieldSync** — ranked **#30 of ~200 entries (4.10/5)** at *Build Something Real: The Serverpod Hackathon* (BuilderBase × Serverpod); judges praised the offline sync design and real-world usefulness
 - **Incident2Fix** — Certificate of Completion, **IBM Bob 2.0 Hackathon** (lablab.ai)
 - **QuoteLens** — Certificate of Participation, **WCC Launchpad 30**
-- **AccessFlow** — submitted to the **Amazon Devices Hackathon** (judging Nov 2026)
+- **AccessFlow** — submitted to the **Amazon Devices Hackathon**
+- **KalaSetu AI** — shortlisted into the prototyping stage at **GAVS / Tech4Bharat**; working prototype live
+- **Google Student Ambassador 2026** (Semester 2) — Gemini student programme, Acharya Institute of Technology
 
 ## 📊 GitHub Stats
 
